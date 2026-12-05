@@ -1,0 +1,56 @@
+instance,material,parts,algo,sheets,util_sheets_pct,consumed_m2,util_consumed_pct,cost_sheets,cost_consumed,runtime_s,min_gap_mm,notes
+J1-faces,acrylic 3mm 2440x1220,20,shelf,1,15.964,1.06,44.82,72.76,25.916,0.001,5.0,"{""rows"": ""across short side""}"
+J1-faces,acrylic 3mm 2440x1220,20,maxrects,1,15.964,0.993,47.848,72.76,24.276,0.001,5.0,{}
+J1-faces,acrylic 3mm 2440x1220,20,raster_bl,1,15.964,0.897,52.997,72.76,21.917,0.701,5.0,"{""cell_mm"": 2.5}"
+J1-faces,acrylic 3mm 2440x1220,20,cpsat_bbox,1,15.964,0.789,60.234,72.76,19.284,60.044,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 1, ""best_bound"": 2969.0, ""obj"": 3078.0, ""sheets_proven_optimal"": true}"
+J1-faces,acrylic 3mm 2440x1220,20,sparrow_trueshape,1,15.964,0.752,63.209,72.76,18.377,20.242,5.03,"{""rounds"": 1}"
+J2-faces,acrylic 3mm 2440x1220,25,shelf,1,13.604,2.398,16.886,72.76,58.62,0.003,5.0,"{""rows"": ""across short side""}"
+J2-faces,acrylic 3mm 2440x1220,25,maxrects,1,13.604,1.842,21.983,72.76,45.028,0.001,,{}
+J2-faces,acrylic 3mm 2440x1220,25,raster_bl,1,13.604,1.842,21.983,72.76,45.028,1.566,5.6,"{""cell_mm"": 2.5}"
+J2-faces,acrylic 3mm 2440x1220,25,cpsat_bbox,1,13.604,1.842,21.983,72.76,45.028,0.039,5.0,"{""status"": ""OPTIMAL"", ""sheet_lb"": 1, ""best_bound"": 3941.0, ""obj"": 3941.0, ""sheets_proven_optimal"": true}"
+J2-faces,acrylic 3mm 2440x1220,25,sparrow_trueshape,1,13.604,1.849,21.902,72.76,45.194,0.38,5.0,"{""rounds"": 1}"
+J3-faces,acrylic 3mm 2440x1220,17,shelf,1,21.929,1.814,35.996,72.76,44.327,0.002,5.0,"{""rows"": ""across short side""}"
+J3-faces,acrylic 3mm 2440x1220,17,maxrects,1,21.929,1.537,42.47,72.76,37.57,0.001,5.0,{}
+J3-faces,acrylic 3mm 2440x1220,17,raster_bl,1,21.929,1.35,48.358,72.76,32.995,1.216,5.0,"{""cell_mm"": 2.5}"
+J3-faces,acrylic 3mm 2440x1220,17,cpsat_bbox,1,21.929,1.487,43.895,72.76,36.35,60.051,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 1, ""best_bound"": 3596.0, ""obj"": 3650.0, ""sheets_proven_optimal"": true}"
+J3-faces,acrylic 3mm 2440x1220,17,sparrow_trueshape,1,21.929,1.491,43.795,72.76,36.433,0.128,5.0,"{""rounds"": 1}"
+J4-faces,acrylic 3mm 2440x1220,29,shelf,1,21.362,1.568,40.55,72.76,38.33,0.003,5.0,"{""rows"": ""across short side""}"
+J4-faces,acrylic 3mm 2440x1220,29,maxrects,1,21.362,1.377,46.176,72.76,33.66,0.001,5.0,{}
+J4-faces,acrylic 3mm 2440x1220,29,raster_bl,1,21.362,1.113,57.121,72.76,27.21,1.753,5.0,"{""cell_mm"": 2.5}"
+J4-faces,acrylic 3mm 2440x1220,29,cpsat_bbox,1,21.362,1.233,51.556,72.76,30.148,60.038,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 1, ""best_bound"": 3347.0, ""obj"": 3442.0, ""sheets_proven_optimal"": true}"
+J4-faces,acrylic 3mm 2440x1220,29,sparrow_trueshape,1,21.362,1.017,62.522,72.76,24.86,20.784,5.0,"{""rounds"": 1}"
+J5-faces,acrylic 3mm 2440x1220,6,shelf,1,24.117,1.727,41.572,72.76,42.21,0.001,5.0,"{""rows"": ""across short side""}"
+J5-faces,acrylic 3mm 2440x1220,6,maxrects,1,24.117,1.615,44.465,72.76,39.463,0.0,,{}
+J5-faces,acrylic 3mm 2440x1220,6,raster_bl,1,24.117,1.394,51.51,72.76,34.066,0.68,7.5,"{""cell_mm"": 2.5}"
+J5-faces,acrylic 3mm 2440x1220,6,cpsat_bbox,1,24.117,1.61,44.6,72.76,39.344,0.039,,"{""status"": ""OPTIMAL"", ""sheet_lb"": 1, ""best_bound"": 3751.0, ""obj"": 3751.0, ""sheets_proven_optimal"": true}"
+J5-faces,acrylic 3mm 2440x1220,6,sparrow_trueshape,1,24.117,1.18,60.855,72.76,28.835,20.311,5.2,"{""rounds"": 1}"
+J6-faces,acrylic 3mm 2440x1220,12,shelf,1,19.001,1.255,45.072,72.76,30.673,0.004,5.0,"{""rows"": ""across short side""}"
+J6-faces,acrylic 3mm 2440x1220,12,maxrects,1,19.001,1.006,56.195,72.76,24.601,0.001,5.0,{}
+J6-faces,acrylic 3mm 2440x1220,12,raster_bl,1,19.001,0.904,62.549,72.76,22.102,0.782,5.0,"{""cell_mm"": 2.5}"
+J6-faces,acrylic 3mm 2440x1220,12,cpsat_bbox,1,19.001,0.858,65.929,72.76,20.969,60.09,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 1, ""best_bound"": 3106.0, ""obj"": 3135.0, ""sheets_proven_optimal"": true}"
+J6-faces,acrylic 3mm 2440x1220,12,sparrow_trueshape,1,19.001,0.781,72.376,72.76,19.101,20.494,5.0,"{""rounds"": 1}"
+J7-faces,acrylic 3mm 3050x1500,23,shelf,3,28.053,12.321,31.251,335.471,301.143,0.007,5.0,"{""rows"": ""along long side""}"
+J7-faces,acrylic 3mm 3050x1500,23,maxrects,3,28.053,9.887,38.941,335.471,241.671,0.002,,{}
+J7-faces,acrylic 3mm 3050x1500,23,raster_bl,2,42.079,9.053,42.532,223.648,221.268,6.221,5.96,"{""cell_mm"": 2.5}"
+J7-faces,acrylic 3mm 3050x1500,23,cpsat_bbox,2,42.079,8.49,45.349,223.648,207.523,60.044,,"{""status"": ""FEASIBLE"", ""sheet_lb"": 2, ""best_bound"": 21781.0, ""obj"": 23923.0, ""sheets_proven_optimal"": true}"
+J7-faces,acrylic 3mm 3050x1500,23,sparrow_trueshape,2,42.079,8.439,45.626,223.648,206.263,21.906,5.01,"{""rounds"": 2}"
+batch-faces,acrylic 3mm 2440x1220,109,shelf,4,28.994,8.568,40.292,291.04,209.433,0.008,5.0,"{""rows"": ""across short side""}"
+batch-faces,acrylic 3mm 2440x1220,109,maxrects,3,38.659,7.297,47.311,218.28,178.363,0.014,5.0,{}
+batch-faces,acrylic 3mm 2440x1220,109,raster_bl,2,57.989,5.484,62.956,145.52,134.039,6.755,5.0,"{""cell_mm"": 2.5}"
+batch-faces,acrylic 3mm 2440x1220,109,cpsat_bbox,3,38.659,7.168,48.165,218.28,175.2,60.098,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 3, ""best_bound"": 23770.0, ""obj"": 27779.0, ""sheets_proven_optimal"": true}"
+batch-faces,acrylic 3mm 2440x1220,109,sparrow_trueshape,2,57.989,5.318,64.924,145.52,129.975,42.722,5.01,"{""rounds"": 2}"
+batch-faces-3050,acrylic 3mm 3050x1500,109,shelf,2,37.731,8.726,39.567,223.648,213.272,0.01,5.0,"{""rows"": ""across short side""}"
+batch-faces-3050,acrylic 3mm 3050x1500,109,maxrects,2,37.731,7.294,47.332,223.648,178.284,0.012,5.0,{}
+batch-faces-3050,acrylic 3mm 3050x1500,109,raster_bl,2,37.731,5.46,63.231,223.648,133.455,8.035,5.0,"{""cell_mm"": 2.5}"
+batch-faces-3050,acrylic 3mm 3050x1500,109,cpsat_bbox,2,37.731,7.109,48.564,223.648,173.759,60.081,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 2, ""best_bound"": 14022.0, ""obj"": 16912.0, ""sheets_proven_optimal"": true}"
+batch-faces-3050,acrylic 3mm 3050x1500,109,sparrow_trueshape,2,37.731,5.338,64.678,223.648,130.469,42.043,5.01,"{""rounds"": 2}"
+batch-backs-ACM,ACM 3mm 3050x1500,97,shelf,2,30.148,7.258,38.008,281.44,223.242,0.008,5.0,"{""rows"": ""across short side""}"
+batch-backs-ACM,ACM 3mm 3050x1500,97,maxrects,2,30.148,6.441,42.829,281.44,198.111,0.008,5.0,{}
+batch-backs-ACM,ACM 3mm 3050x1500,97,raster_bl,1,60.296,4.572,60.332,140.72,140.637,10.726,5.0,"{""cell_mm"": 2.5}"
+batch-backs-ACM,ACM 3mm 3050x1500,97,cpsat_bbox,2,30.148,6.2,44.491,281.44,190.71,60.059,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 2, ""best_bound"": 13747.0, ""obj"": 16306.0, ""sheets_proven_optimal"": true}"
+batch-backs-ACM,ACM 3mm 3050x1500,97,sparrow_trueshape,1,60.296,4.277,64.493,140.72,131.563,21.372,5.0,"{""rounds"": 1}"
+batch-faces-all7,acrylic 3mm 3050x1500,132,shelf,6,26.604,20.767,35.164,670.943,507.607,0.01,5.0,"{""rows"": ""across short side""}"
+batch-faces-all7,acrylic 3mm 3050x1500,132,maxrects,4,39.905,15.408,47.395,447.295,376.608,0.008,5.0,{}
+batch-faces-all7,acrylic 3mm 3050x1500,132,raster_bl,3,53.207,11.968,61.018,335.471,292.527,17.443,5.0,"{""cell_mm"": 2.5}"
+batch-faces-all7,acrylic 3mm 3050x1500,132,cpsat_bbox,4,39.905,15.253,47.878,447.295,372.813,60.181,5.0,"{""status"": ""FEASIBLE"", ""sheet_lb"": 4, ""best_bound"": 51393.0, ""obj"": 58873.0, ""sheets_proven_optimal"": true}"
+batch-faces-all7,acrylic 3mm 3050x1500,132,sparrow_trueshape,3,53.207,12.385,58.966,335.471,302.707,64.208,5.0,"{""rounds"": 3}"

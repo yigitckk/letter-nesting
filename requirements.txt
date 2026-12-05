@@ -1,0 +1,9 @@
+# tested with Python 3.14
+ezdxf>=1.4,<2        # only needed to re-extract parts from DXF (scripts/extract_parts.py)
+shapely>=2.2,<3
+numpy>=2.5,<3
+scipy>=1.18,<2
+ortools>=9.15,<10
+rectpack>=0.2.2,<0.3
+matplotlib>=3.11,<4
+spyrrow>=0.10,<0.11   # sparrow true-shape nester (Rust, prebuilt wheels)

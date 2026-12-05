@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/sources.local.json
+results/demo/
+*.local.json
